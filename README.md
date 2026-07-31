@@ -6,8 +6,8 @@ pkg update && pkg upgrade
 pkg install python
 pkg install python-pip
 pkg install git
-git clone https://github.com/Dra-Ganzz/Pyo-Encrypted
-cd Pyo-Encrypted
+git clone https://github.com/HzStoreXL/pyoenc
+cd pyoenc
 python encrypt.py
 ```
 
